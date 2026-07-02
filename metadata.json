@@ -1,0 +1,6 @@
+{
+  "name": "FluentCity AI",
+  "description": "Practise the English you actually need where you live. AI-powered English practice for daily life, work, study, and local situations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
